@@ -1,5 +1,25 @@
 # SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge
 
+SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge
+
+[![arXiv](https://img.shields.io/badge/arXiv-2512.01629-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2512.01629) [![Project Page](<https://img.shields.io/badge/🏠-Project%20Page-blue.svg>)](https://heyumeng.com/SPARK/index.html)
+
+## Table of contents
+
+- [📰 News](#news)
+- [🔧 Installation](#installation)
+- [Pretrained weights](#pretrained-weights)
+- [💡 Quick Start](#quick-start)
+- [📚 Data Preprocessing](#data-preprocessing)
+- [🏋️ Training](#training)
+- [🚀 Common Script Entrypoints](#common-script-entrypoints)
+- [🗂️ Script Layout](#script-layout)
+- [🤗 Pushing Pretrained Weights to HuggingFace](#pushing-pretrained-weights-to-huggingface)
+- [🙏 Acknowledgement](#acknowledgement)
+- [📝 Citation](#citation)
+
+---
+
 <h4 align="center">
 
 [Yumeng He<sup>*</sup>](https://heyumeng.com/),
@@ -7,9 +27,6 @@
 [Jiayin Lu<sup>*</sup>](https://jlu227.wixsite.com/kay-lu),
 [Yin Yang](https://yangzzzy.github.io/),
 [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/)
-
-[![arXiv](https://img.shields.io/badge/arXiv-2512.01629-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2512.01629)
-[![Project Page](<https://img.shields.io/badge/🏠-Project%20Page-blue.svg>)](https://heyumeng.com/SPARK/index.html)
 
 <p align="center">
     <img width="90%" alt="pipeline" src="./assets/SPARK_teaser.png">
@@ -198,3 +215,11 @@ If you find SPARK useful for your research, please cite:
   year={2026}
 }
 ```
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
